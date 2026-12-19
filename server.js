@@ -88,7 +88,7 @@ app.post('/tasks', (req, res) => {
  *
  * Skriv din kod här nedanför: ** */
 app.get('/tasks/:id', (req, res) => {
-  const task = tasks.find((t) => t.id === req.params.id);
+  const task = tasks.find((item) => item.id === req.params.id);
 
   if (!task) {
     return res.status(404).json({ error: 'Task hittades inte' });
